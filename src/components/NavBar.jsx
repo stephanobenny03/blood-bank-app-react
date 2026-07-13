@@ -13,6 +13,7 @@ const NavBar = () => {
                         <div className="navbar-nav">
                             <a className="nav-link active" aria-current="page" href="/">Home</a>
                             <a className="nav-link" href="/add">Add Donor</a>
+                            <a className="nav-link" href="/view">View Donors</a>
                             
                             <a className="nav-link disabled" aria-disabled="true">Disabled</a>
                         </div>

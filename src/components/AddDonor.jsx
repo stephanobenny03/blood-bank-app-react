@@ -42,7 +42,7 @@ const AddDonor = () => {
     return (
 
         <div>
-            <NavBar />
+            <NavBar/>
 
 
 
